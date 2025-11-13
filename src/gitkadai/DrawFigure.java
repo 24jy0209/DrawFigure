@@ -20,14 +20,15 @@ public class DrawFigure {
 
 		//矩形を描く(中心座標x, y, 幅, 高さ, 色, 塗りつぶし)
 		EZ.addRectangle(100,300, 100,50, Color.CYAN, true);
-		
+			
 		//ポリゴンを描く(座標配列x, 座標配列y, 色, 塗りつぶし)
 		int[] xp = {200,300,220,250,290,200};
 		int[] yp = {100,100,200,80,190,100};
 		EZ.addPolygon(xp, yp, Color.MAGENTA, false);
 
 		//イメージを描画 (ファイル名, 中心座標x, 中心座標y)
-		EZ.addImage("src/gitkadai/cat.jpg", 300,300);
+		EZImage cat = EZ.addImage("src/gitkadai/cat.jpg", 300, 300);
+		cat.turnLeft(30);
 
 		//文字を描画する(文字列の中心座標x, 文字列の中心座標y, 文字列，色 [,サイズ] )
 		EZ.addText(40,20, "Hello World", Color.BLACK, 12);
